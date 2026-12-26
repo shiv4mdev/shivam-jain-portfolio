@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    background-color: #d6e6fa;
+    color: #0a2656;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background:
+      radial-gradient(ellipse 90% 55% at 10% 8%, rgba(255, 255, 255, 0.72), transparent 60%),
+      radial-gradient(ellipse 75% 45% at 92% 16%, rgba(160, 198, 245, 0.45), transparent 62%),
+      radial-gradient(ellipse 80% 60% at 50% 100%, rgba(173, 208, 248, 0.55), transparent 65%),
+      linear-gradient(155deg, #dce9fa 0%, #c9def7 48%, #dbeafb 100%);
+    background-attachment: fixed;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1659a8;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+@layer components {
+  /* Signature deck-sheet surface reproducing the reference image's ice-blue-to-white cards */
+  .deck-sheet {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #f7fbff 0%, #e7f2fe 52%, #d3e5fc 100%);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    box-shadow:
+      0 22px 50px -18px rgba(10, 38, 86, 0.16),
+      0 4px 14px -4px rgba(22, 89, 168, 0.09);
+  }
+
+  .deck-sheet-soft {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #fafdff 0%, #edf5fe 56%, #d9eafd 100%);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow:
+      0 20px 44px -18px rgba(10, 38, 86, 0.14),
+      0 4px 12px -4px rgba(22, 89, 168, 0.08);
+  }
+
+  .signature-stroke {
+    text-shadow:
+      0 4px 18px rgba(10, 38, 86, 0.42),
+      0 1px 3px rgba(10, 38, 86, 0.35);
+  }
+
+  .nav-link-underline {
+    position: relative;
+  }
+
+  .nav-link-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #0a2656, #1659a8);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .nav-link-underline:hover::after,
+  .nav-link-underline:focus-visible::after,
+  .nav-link-underline[data-active='true']::after {
+    transform: scaleX(1);
+  }
+}
+
+/* Subtle diagonal window-light ambiance matching the reference presentation canvas */
+.ambient-light-streak {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background:
+    linear-gradient(
+      118deg,
+      rgba(255, 255, 255, 0.22) 0%,
+      rgba(255, 255, 255, 0.02) 26%,
+      transparent 44%,
+      rgba(22, 89, 168, 0.06) 64%,
+      rgba(255, 255, 255, 0.18) 84%,
+      transparent 100%
+    );
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Shivam Jain">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2656" />
+      <stop offset="100%" stop-color="#1659A8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <path
+    d="M46 0C44 10 52 16 64 18V0H46Z"
+    fill="#9FC4F2"
+    fill-opacity="0.38"
+  />
+  <path
+    d="M0 48C12 46 20 53 24 64H0V48Z"
+    fill="#C7DDFB"
+    fill-opacity="0.28"
+  />
+  <text
+    x="30"
+    y="42"
+    text-anchor="middle"
+    font-family="Poppins, Arial, sans-serif"
+    font-size="25"
+    font-weight="800"
+    letter-spacing="-1.5"
+    fill="#FFFFFF"
+  >SJ</text>
+  <path
+    d="M49 17L50.3 20.7L54 22L50.3 23.3L49 27L47.7 23.3L44 22L47.7 20.7L49 17Z"
+    fill="#C7DDFB"
+  />
+</svg>
